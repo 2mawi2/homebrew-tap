@@ -1,6 +1,6 @@
 cask "clicket" do
-  version "1.0.96"
-  sha256 "6f0cb7a0cbc7848e9da5c4dd9969bbe5d64cd991b0049204cf280b79b4a05959"
+  version "1.0.98"
+  sha256 "db6e97c915a38169c76af4a43aa3490b1260f9544818e6700bf6b7932508dce6"
 
   url "https://github.com/2mawi2/clicket-releases/releases/download/v#{version}/Clicket.zip"
   name "Clicket"
